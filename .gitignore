@@ -1,0 +1,14 @@
+
+# Playwright
+node_modules/
+.env
+reports/
+screenshots/
+.features-gen/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/temp
+docs\srs
